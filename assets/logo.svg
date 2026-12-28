@@ -1,0 +1,7 @@
+<svg viewBox="0 0 122 58" xmlns="http://www.w3.org/2000/svg" fill="#1a191a">
+<g transform="translate(2 8) skewX(-11)">
+<path d="M7 2H19V32H33V42H7Z"/>
+<path d="M30 2H44L52 22 60 2H74V42H63V19L55 38H48L41 19V42H30Z"/>
+<path fill-rule="evenodd" d="M69 42L84 2H99L114 42H101L99 35H84L82 42ZM86.5 26H96.5L91.5 11Z"/></g>
+<circle fill="#df007b" cx="115" cy="7" r="6.5"/>
+</svg>
