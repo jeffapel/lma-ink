@@ -27,8 +27,8 @@ const projects = [
   },
   {
     ground:'#ffed74', date:'2024–2026',
-    context:'I led the redesign of Liberty & Law, the Institute’s bimonthly newsletter, and later directed its design. Each issue needed to feel familiar, even when the stories called for very different treatments.',
-    detail:'The masthead stays in the same corner. Inside, I let each story set the pace. A photograph stretches across both pages of one feature. In another, a single word, “Dissent,” takes over the headline.',
+    context:'I led the redesign of Liberty & Law, the Institute’s bimonthly newsletter, and later directed its design for over nine years. Each issue needed to feel familiar, even when the stories called for very different treatments.',
+    detail:'The cover design stays consistent from issue to issue. Inside, I let each story set the pace.',
     spreads:[
       ['December 2025 feature','ll25',4,'A woman seated by the sea below a red headline','A second portrait over the same coastline'],
       ['Taking Flight','ll25',8,'An airport portrait above an angled headline','A matching diagonal photo treatment'],
